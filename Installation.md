@@ -7,4 +7,4 @@ The installation of Tulsa can be found in [run-configuration of Tulsa](https://g
 ## For APDR:
 
 ### Binary installation
-Create a directory for ADPR. Then download the 
+Create a directory for ADPR. Then download the files from the following directory:
