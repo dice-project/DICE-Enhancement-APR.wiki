@@ -2,6 +2,7 @@
 
 Create a directory for APR module. Then use Git or checkout with SVN using the following web URL.
 
+**https://github.com/dice-project/DICE-Enhancement-APR.git**
 
 ## For Tulsa:
 
@@ -10,6 +11,17 @@ The installation of Tulsa can be found in [run-configuration of Tulsa](https://g
 ## For APDR:
 
 ### Binary installation
-Create a directory for ADPR. Then download the files from the following directory:
+The binary distribution is now available under ./bin/
 
-https://github.com/dice-project/DICE-Enhancement-APR/tree/master/APDR/bin
+See the Getting Started section for usage instructions.
+
+### Sources installation and compilation
+The source files are now available under ./src/. To compile run,
+
+**cd APDR\src**
+
+**mcc -m APDR.m mainEXP.m IWMaxCallCheck.m IWMaxResTCheck.m ECMaxEntryCheck.m ECMaxUtilCheck.m**
+
+This will generate an APDR.exe binary (Windows).
+
+See the Getting Started section for usage instructions.
