@@ -1,3 +1,0 @@
-# Prerequisites
-
-For Tulsa: 
