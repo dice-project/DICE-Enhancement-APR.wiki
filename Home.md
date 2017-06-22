@@ -11,8 +11,6 @@ The DICE Anti-Patterns and Refactoring (APR) module is designed to achieve the f
 
 A high-level overview of the APR module is given in the figure below:
 
-![Architecture of APR Module](F:\APR.png)
-
 # Contact
 
 If you notice a bug, want to request a feature or have a question or feedback, please send an email to the tool maintainer:   
