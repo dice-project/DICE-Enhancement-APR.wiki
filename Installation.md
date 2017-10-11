@@ -6,7 +6,8 @@ Create a directory for APR module. Then use Git or checkout with SVN using the f
 
 ## For Tulsa:
 
-The installation of Tulsa can be found in [run-configuration of Tulsa](https://github.com/dice-project/DICE-Enhancement-APR/blob/master/doc/Run-Configuration%20of%20Tulsa.pdf).
+The source code of Tulsa can be found in [DICE-Tulsa](https://github.com/dice-project/DICE-Tulsa) 
+The installation of Tulsa can be found in [run-configuration of Tulsa](https://github.com/dice-project/DICE-Tulsa/blob/master/Doc/Run-Configuration%20of%20Tulsa.pdf).
 
 ## For APDR:
 
