@@ -1,8 +1,8 @@
-# Installation
-
-Create a directory for APR module. Then use Git or checkout with SVN using the following web URL.
+Create a directory for APR module. Then use Git or checkout with SVN using the following web URLs.
 
 **https://github.com/dice-project/DICE-Enhancement-APR.git**
+
+**https://github.com/dice-project/DICE-Tulsa.git**
 
 ## For Tulsa:
 
