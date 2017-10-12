@@ -6,7 +6,7 @@ The instruction of how to get start with Tulsa can be found at [Run-configuratio
 
 Before we run the APDR tool, we need to specify the input data format and the configuration file ([DICE-APR-Configuration.xml](https://github.com/dice-project/DICE-Enhancement-APR/blob/master/doc/DICE-APR-Configuration.xml)) provided for anti-patterns detection and refactoring. These are the only inputs required to run the APDR tool. It may be invoked from the command line, e.g., the following is an example of running APR on Windows Operating Systems:
 
->diceAPR DICE-APR-Configuration.xml
+**_diceAPR DICE-APR-Configuration.xml_**
 
 where diceAPR is a standalone executable file generated from APDR source code in Matlab, and the DICE-APR-Configuration.xml is a configuration file.
 
